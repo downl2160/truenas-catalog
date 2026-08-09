@@ -15,3 +15,12 @@ resources:
     cpu: 300m
   requests:
     cpu: 100m
+
+# Environment Variables
+env:
+  PUID: "1000"
+  PGID: "1000"
+
+# Host Path to your TrueNAS Media Dataset
+# IMPORTANT: You MUST change this in the TrueNAS App Configuration UI to match your actual media dataset path!
+mediaPath: "/mnt/tank/media"

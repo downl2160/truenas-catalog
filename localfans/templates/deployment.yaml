@@ -24,3 +24,16 @@ spec:
               protocol: TCP
           resources:
             {{- toYaml .Values.resources | nindent 12 }}
+          env:
+            - name: PUID
+              value: {{ .Values.env.PUID | quote }}
+            - name: PGID
+              value: {{ .Values.env.PGID | quote }}
+          volumeMounts:
+            - name: media-storage
+              mountPath: /media
+      volumes:
+        - name: media-storage
+          hostPath:
+            path: {{ .Values.mediaPath | quote }}
+            type: Directory
