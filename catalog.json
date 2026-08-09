@@ -1,0 +1,6 @@
+{
+  "name": "localfans-catalog",
+  "repository": "https://github.com/downl2160/truenas-catalog",
+  "maintainer": "Siddharth",
+  "description": "Custom TrueNAS Catalog for LocalFans"
+}
