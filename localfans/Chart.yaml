@@ -1,0 +1,6 @@
+apiVersion: v2
+name: localfans
+description: A Helm chart for LocalFans backend
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
